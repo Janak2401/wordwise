@@ -5,12 +5,13 @@ import 'package:sqflite/sqflite.dart';
 import '../../core/constants/game_constants.dart';
 import '../models/word.dart';
 import '../models/bookmarked_word.dart';
+import 'word_sync.dart';
 
 class DictionaryDatabase {
   static final DictionaryDatabase instance = DictionaryDatabase._init();
   static Database? _database;
 
-  static const int _schemaVersion = 2;
+  static const int _schemaVersion = 3;
   static const String _wordsAsset = 'assets/data/words.json';
 
   DictionaryDatabase._init();
@@ -25,15 +26,21 @@ class DictionaryDatabase {
     final dbPath = await getApplicationDocumentsDirectory();
     final path = '${dbPath.path}/$filePath';
 
-    return await openDatabase(
+    final db = await openDatabase(
       path,
       version: _schemaVersion,
-      onCreate: _createDB,
-      onUpgrade: _upgradeDB,
+      onCreate: (db, version) => createTables(db),
+      onUpgrade: upgradeTables,
     );
+
+    // Fills a new database and applies word list edits in place; skipped when nothing changed.
+    final lists = jsonDecode(await rootBundle.loadString(_wordsAsset)) as Map<String, dynamic>;
+    await WordSync.syncIfChanged(db, lists);
+    return db;
   }
 
-  Future<void> _createDB(Database db, int version) async {
+  /// Creates the full current schema on an empty database. The words themselves come from [WordSync].
+  static Future<void> createTables(DatabaseExecutor db) async {
     await db.execute('''
       CREATE TABLE words (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -76,43 +83,27 @@ class DictionaryDatabase {
 
     await db.execute('CREATE INDEX idx_daily_date ON daily_history(played_date)');
 
-    await _seedWords(db);
+    await _createMetaTable(db);
   }
 
-  // The app is not published yet, so upgrades rebuild everything from the asset.
-  Future<void> _upgradeDB(Database db, int oldVersion, int newVersion) async {
-    await db.execute('DROP TABLE IF EXISTS word_bank');
-    await db.execute('DROP TABLE IF EXISTS daily_history');
-    await db.execute('DROP TABLE IF EXISTS words');
-    await _createDB(db, newVersion);
+  static Future<void> _createMetaTable(DatabaseExecutor db) async {
+    await db.execute('CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT)');
   }
 
-  /// Loads the curated word lists. Each list's order is its daily play order.
-  Future<void> _seedWords(Database db) async {
-    final raw = await rootBundle.loadString(_wordsAsset);
-    final lists = jsonDecode(raw) as Map<String, dynamic>;
-    final batch = db.batch();
-
-    for (final list in lists.values) {
-      final entries = list as List<dynamic>;
-      for (var i = 0; i < entries.length; i++) {
-        final entry = entries[i] as Map<String, dynamic>;
-        final word = (entry['word'] as String).trim().toUpperCase();
-        batch.insert('words', {
-          'word': word,
-          'length': word.length,
-          'definition': entry['definition'],
-          'phonetic': entry['phonetic'],
-          'part_of_speech': entry['part_of_speech'],
-          'example': entry['example'],
-          'synonyms': entry['synonyms'],
-          'difficulty': entry['difficulty'] ?? 1,
-          'schedule_index': i,
-        });
-      }
+  /// Moves an older schema to the current one. Only version 1 data is discarded.
+  static Future<void> upgradeTables(DatabaseExecutor db, int oldVersion, int newVersion) async {
+    if (oldVersion < 2) {
+      // Version 1 had a different word table and no saved data worth keeping.
+      await db.execute('DROP TABLE IF EXISTS word_bank');
+      await db.execute('DROP TABLE IF EXISTS daily_history');
+      await db.execute('DROP TABLE IF EXISTS words');
+      await createTables(db);
+      return;
     }
-
-    await batch.commit(noResult: true);
+    if (oldVersion < 3) {
+      // Adds the table holding the word list fingerprint; existing data is kept.
+      await _createMetaTable(db);
+    }
   }
 
   Future<Word?> getWordById(int id) async {
@@ -156,9 +147,16 @@ class DictionaryDatabase {
 
   /// The scheduled word of [length] for [date]. Every device gets the same word on the same day.
   Future<Word?> getDailyWordForDate(DateTime date, int length) async {
-    final db = await instance.database;
+    return dailyWord(await instance.database, date, length);
+  }
+
+  /// Picks from scheduled words only; words dropped from the lists have a negative index.
+  static Future<Word?> dailyWord(DatabaseExecutor db, DateTime date, int length) async {
     final count = Sqflite.firstIntValue(
-          await db.rawQuery('SELECT COUNT(*) FROM words WHERE length = ?', [length]),
+          await db.rawQuery(
+            'SELECT COUNT(*) FROM words WHERE length = ? AND schedule_index >= 0',
+            [length],
+          ),
         ) ??
         0;
     if (count == 0) return null;

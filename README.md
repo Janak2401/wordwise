@@ -31,7 +31,7 @@
 - `assets/data/words.json` holds the answer lists: `five` and `six`, 365 entries each. Each list's order is its daily play order (day 0 is `GameConstants.scheduleEpoch`).
 - Each entry has `word`, `part_of_speech`, `definition` (shown as the in-game clue, so it never contains the word), `phonetic`, `example`, `synonyms` and `difficulty` (1–3).
 - `assets/data/valid_guesses.txt` is the list of accepted 5- and 6-letter guesses.
-- After changing `words.json`, bump `_schemaVersion` in `dictionary_db.dart` and `_localDataVersion` in `main.dart` so installed apps rebuild their word table.
+- Edits to `words.json` reach installed apps on their next launch: `WordSync` notices the list changed and updates each word in place (matched by its text), so bookmarks, history and today's game are kept. Removing a word only takes it off the schedule; nothing is deleted.
 
 ---
 
