@@ -31,7 +31,7 @@
    "word": "YIELD",
    "part_of_speech": "verb",
    "definition": "Produce or provide, as a crop, profit, or result",
-   "phonetic": "/jiːld/",
+   "phonetic": "/ˈjiːld/",
    "example": "The orchard yields a large crop of apples.",
    "synonyms": "produce, generate, bear, provide",
    "difficulty": 1
@@ -58,7 +58,7 @@
    "word": "VAGUE",
    "part_of_speech": "adjective",
    "definition": "Uncertain, indefinite, or unclear in meaning",
-   "phonetic": "/veɪɡ/",
+   "phonetic": "/ˈveɪɡ/",
    "example": "He gave only a vague answer to the question.",
    "synonyms": "unclear, hazy, imprecise, fuzzy",
    "difficulty": 1
@@ -67,7 +67,7 @@
    "word": "SCOUR",
    "part_of_speech": "verb",
    "definition": "Search an area thoroughly and quickly",
-   "phonetic": "/skaʊɚ/",
+   "phonetic": "/ˈskaʊɚ/",
    "example": "Volunteers scoured the woods for the missing child.",
    "synonyms": "comb, search, rake, ransack",
    "difficulty": 2
@@ -76,7 +76,7 @@
    "word": "SCOFF",
    "part_of_speech": "verb",
    "definition": "Speak about something in a mocking, dismissive way",
-   "phonetic": "/skɑːf/",
+   "phonetic": "/ˈskɑːf/",
    "example": "Critics scoffed at the idea of electric cars.",
    "synonyms": "mock, jeer, deride, sneer",
    "difficulty": 2
@@ -85,7 +85,7 @@
    "word": "PRUDE",
    "part_of_speech": "noun",
    "definition": "A person who is easily shocked by improper or sexual matters",
-   "phonetic": "/pruːd/",
+   "phonetic": "/ˈpruːd/",
    "example": "He was no prude, but the film's language shocked him.",
    "synonyms": "puritan, prig, moralist",
    "difficulty": 2
@@ -94,7 +94,7 @@
    "word": "QUIRK",
    "part_of_speech": "noun",
    "definition": "A peculiar aspect of a person's character or behavior",
-   "phonetic": "/kwɝːk/",
+   "phonetic": "/ˈkwɝːk/",
    "example": "Humming while he works is one of his quirks.",
    "synonyms": "idiosyncrasy, oddity, peculiarity, eccentricity",
    "difficulty": 2
@@ -121,7 +121,7 @@
    "word": "TRAIT",
    "part_of_speech": "noun",
    "definition": "A distinguishing quality or characteristic of a person",
-   "phonetic": "/treɪt/",
+   "phonetic": "/ˈtreɪt/",
    "example": "Kindness is her most admirable trait.",
    "synonyms": "characteristic, attribute, quality, feature",
    "difficulty": 1
@@ -220,7 +220,7 @@
    "word": "PRUNE",
    "part_of_speech": "verb",
    "definition": "Trim a tree or shrub by cutting away dead or overgrown branches",
-   "phonetic": "/pruːn/",
+   "phonetic": "/ˈpruːn/",
    "example": "Every winter she prunes the apple trees.",
    "synonyms": "trim, clip, cut back, lop",
    "difficulty": 1
@@ -292,7 +292,7 @@
    "word": "STINT",
    "part_of_speech": "noun",
    "definition": "A person's fixed or allotted period of work",
-   "phonetic": "/stɪnt/",
+   "phonetic": "/ˈstɪnt/",
    "example": "She did a two-year stint in the army.",
    "synonyms": "spell, term, stretch, tour",
    "difficulty": 2
@@ -400,7 +400,7 @@
    "word": "SPITE",
    "part_of_speech": "noun",
    "definition": "A desire to hurt, annoy, or offend someone",
-   "phonetic": "/spaɪt/",
+   "phonetic": "/ˈspaɪt/",
    "example": "He broke his sister's toy out of spite.",
    "synonyms": "malice, malevolence, vindictiveness, ill will",
    "difficulty": 2
@@ -454,7 +454,7 @@
    "word": "TRAMP",
    "part_of_speech": "verb",
    "definition": "Walk heavily or wearily for a long distance",
-   "phonetic": "/træmp/",
+   "phonetic": "/ˈtræmp/",
    "example": "We tramped through the mud for hours.",
    "synonyms": "trudge, plod, trek, slog",
    "difficulty": 2
@@ -562,7 +562,7 @@
    "word": "SWOON",
    "part_of_speech": "verb",
    "definition": "Faint from extreme emotion, or be overcome with admiration",
-   "phonetic": "/swuːn/",
+   "phonetic": "/ˈswuːn/",
    "example": "Fans swooned as the singer took the stage.",
    "synonyms": "faint, collapse, gush, rave",
    "difficulty": 2
@@ -589,7 +589,7 @@
    "word": "THROB",
    "part_of_speech": "verb",
    "definition": "Beat or pulse with a strong, regular rhythm",
-   "phonetic": "/θrɑːb/",
+   "phonetic": "/ˈθrɑːb/",
    "example": "His head throbbed after the long flight.",
    "synonyms": "pulse, pound, beat, ache",
    "difficulty": 2
@@ -598,7 +598,7 @@
    "word": "SLOTH",
    "part_of_speech": "noun",
    "definition": "Reluctance to work or make an effort; laziness",
-   "phonetic": "/slɔːθ/",
+   "phonetic": "/ˈslɔːθ/",
    "example": "Sloth is counted among the seven deadly sins.",
    "synonyms": "laziness, idleness, indolence, inertia",
    "difficulty": 2
@@ -670,9 +670,9 @@
    "word": "VERSE",
    "part_of_speech": "noun",
    "definition": "Writing arranged with a metrical rhythm; poetry",
-   "phonetic": "/vɝːs/",
-   "example": "The poem's final verse moved her to tears.",
-   "synonyms": "poetry, stanza, rhyme, poem",
+   "phonetic": "/ˈvɝːs/",
+   "example": "She wrote the whole play in verse rather than prose.",
+   "synonyms": "poetry, rhyme, meter, poesy",
    "difficulty": 1
   },
   {
@@ -733,7 +733,7 @@
    "word": "ROUSE",
    "part_of_speech": "verb",
    "definition": "Wake someone up, or stir someone to feeling or action",
-   "phonetic": "/raʊz/",
+   "phonetic": "/ˈraʊz/",
    "example": "The alarm failed to rouse him from sleep.",
    "synonyms": "wake, awaken, stir, provoke",
    "difficulty": 2
@@ -796,7 +796,7 @@
    "word": "SHARD",
    "part_of_speech": "noun",
    "definition": "A jagged piece of broken glass, pottery, or metal",
-   "phonetic": "/ʃɑːrd/",
+   "phonetic": "/ˈʃɑːrd/",
    "example": "He swept up the shards of the broken vase.",
    "synonyms": "fragment, sliver, splinter, piece",
    "difficulty": 2
@@ -814,7 +814,7 @@
    "word": "STERN",
    "part_of_speech": "adjective",
    "definition": "Serious and strict, especially in asserting authority",
-   "phonetic": "/stɝːn/",
+   "phonetic": "/ˈstɝːn/",
    "example": "The teacher gave him a stern warning.",
    "synonyms": "strict, severe, harsh, austere",
    "difficulty": 1
@@ -841,7 +841,7 @@
    "word": "VOUCH",
    "part_of_speech": "verb",
    "definition": "Confirm someone's honesty or reliability from personal experience",
-   "phonetic": "/vaʊtʃ/",
+   "phonetic": "/ˈvaʊtʃ/",
    "example": "I can vouch for her honesty.",
    "synonyms": "attest, guarantee, endorse, confirm",
    "difficulty": 2
@@ -886,7 +886,7 @@
    "word": "PSALM",
    "part_of_speech": "noun",
    "definition": "A sacred song or hymn, especially one from the Bible",
-   "phonetic": "/sɑːm/",
+   "phonetic": "/ˈsɑːm/",
    "example": "The congregation recited a psalm together.",
    "synonyms": "hymn, chant, canticle",
    "difficulty": 2
@@ -904,7 +904,7 @@
    "word": "BRAVE",
    "part_of_speech": "adjective",
    "definition": "Ready to face and endure danger or pain; showing courage",
-   "phonetic": "/breɪv/",
+   "phonetic": "/ˈbreɪv/",
    "example": "The brave firefighter rescued the child from the flames.",
    "synonyms": "courageous, bold, fearless, valiant",
    "difficulty": 1
@@ -949,7 +949,7 @@
    "word": "SALVE",
    "part_of_speech": "noun",
    "definition": "An ointment used to soothe or heal the skin",
-   "phonetic": "/sæv/",
+   "phonetic": "/ˈsæv/",
    "example": "She applied a soothing salve to the burn.",
    "synonyms": "ointment, balm, cream, lotion",
    "difficulty": 2
@@ -967,7 +967,7 @@
    "word": "SCOWL",
    "part_of_speech": "verb",
    "definition": "Frown in an angry or bad-tempered way",
-   "phonetic": "/skaʊl/",
+   "phonetic": "/ˈskaʊl/",
    "example": "The guard scowled at the noisy tourists.",
    "synonyms": "frown, glower, glare, lour",
    "difficulty": 2
@@ -1012,7 +1012,7 @@
    "word": "QUELL",
    "part_of_speech": "verb",
    "definition": "Suppress a disturbance or calm an unpleasant feeling",
-   "phonetic": "/kwɛl/",
+   "phonetic": "/ˈkwɛl/",
    "example": "Police moved quickly to quell the riot.",
    "synonyms": "suppress, subdue, calm, quash",
    "difficulty": 2
@@ -1021,7 +1021,7 @@
    "word": "WINCE",
    "part_of_speech": "verb",
    "definition": "Make a slight involuntary grimace in response to pain or distress",
-   "phonetic": "/wɪns/",
+   "phonetic": "/ˈwɪns/",
    "example": "She winced as the nurse cleaned the cut.",
    "synonyms": "grimace, flinch, cringe, recoil",
    "difficulty": 2
@@ -1041,7 +1041,7 @@
    "definition": "A person holding religious beliefs other than the main world religions",
    "phonetic": "/ˈpeɪɡən/",
    "example": "Ancient pagans celebrated the winter solstice.",
-   "synonyms": "heathen, polytheist, idolater, infidel",
+   "synonyms": "polytheist, heathen, nature worshipper",
    "difficulty": 2
   },
   {
@@ -1075,7 +1075,7 @@
    "word": "VERGE",
    "part_of_speech": "noun",
    "definition": "An edge or border; the point at which something is about to happen",
-   "phonetic": "/vɝːdʒ/",
+   "phonetic": "/ˈvɝːdʒ/",
    "example": "The company was on the verge of bankruptcy.",
    "synonyms": "brink, edge, threshold, point",
    "difficulty": 2
@@ -1120,7 +1120,7 @@
    "word": "REALM",
    "part_of_speech": "noun",
    "definition": "A kingdom, or a field of activity or interest",
-   "phonetic": "/rɛlm/",
+   "phonetic": "/ˈrɛlm/",
    "example": "The treaty brought peace to the realm.",
    "synonyms": "kingdom, domain, sphere, dominion",
    "difficulty": 2
@@ -1156,7 +1156,7 @@
    "word": "TERSE",
    "part_of_speech": "adjective",
    "definition": "Sparing in the use of words; abrupt",
-   "phonetic": "/tɝːs/",
+   "phonetic": "/ˈtɝːs/",
    "example": "Her terse reply ended the conversation.",
    "synonyms": "curt, brusque, concise, clipped",
    "difficulty": 2
@@ -1210,7 +1210,7 @@
    "word": "TRITE",
    "part_of_speech": "adjective",
    "definition": "Overused and consequently lacking originality",
-   "phonetic": "/traɪt/",
+   "phonetic": "/ˈtraɪt/",
    "example": "The film's plot was trite and predictable.",
    "synonyms": "banal, hackneyed, cliched, stale",
    "difficulty": 2
@@ -1318,7 +1318,7 @@
    "word": "TAINT",
    "part_of_speech": "verb",
    "definition": "Contaminate or pollute something, or damage its reputation",
-   "phonetic": "/teɪnt/",
+   "phonetic": "/ˈteɪnt/",
    "example": "The water supply was tainted with chemicals.",
    "synonyms": "contaminate, pollute, sully, tarnish",
    "difficulty": 2
@@ -1372,7 +1372,7 @@
    "word": "SEIZE",
    "part_of_speech": "verb",
    "definition": "Take hold of suddenly and forcibly",
-   "phonetic": "/siːz/",
+   "phonetic": "/ˈsiːz/",
    "example": "She seized the rope with both hands.",
    "synonyms": "grab, grasp, snatch, capture",
    "difficulty": 1
@@ -1390,7 +1390,7 @@
    "word": "SNEER",
    "part_of_speech": "verb",
    "definition": "Smile or speak in a contemptuous or mocking way",
-   "phonetic": "/snɪr/",
+   "phonetic": "/ˈsnɪr/",
    "example": "She sneered at their cheap decorations.",
    "synonyms": "scoff, jeer, mock, deride",
    "difficulty": 2
@@ -1408,7 +1408,7 @@
    "word": "VOGUE",
    "part_of_speech": "noun",
    "definition": "The prevailing fashion or style at a particular time",
-   "phonetic": "/voʊɡ/",
+   "phonetic": "/ˈvoʊɡ/",
    "example": "Wide-legged trousers are back in vogue.",
    "synonyms": "fashion, trend, craze, style",
    "difficulty": 2
@@ -1435,7 +1435,7 @@
    "word": "TRYST",
    "part_of_speech": "noun",
    "definition": "A private romantic meeting between lovers",
-   "phonetic": "/trɪst/",
+   "phonetic": "/ˈtrɪst/",
    "example": "The couple arranged a secret tryst in Paris.",
    "synonyms": "rendezvous, assignation, date, liaison",
    "difficulty": 3
@@ -1452,10 +1452,10 @@
   {
    "word": "SHREW",
    "part_of_speech": "noun",
-   "definition": "A bad-tempered, nagging woman; also a small mouselike mammal",
-   "phonetic": "/ʃruː/",
-   "example": "Shakespeare wrote a comedy about taming a shrew.",
-   "synonyms": "scold, harridan, termagant, virago",
+   "definition": "A tiny mouselike mammal with a long pointed snout that eats insects",
+   "phonetic": "/ˈʃruː/",
+   "example": "A tiny shrew darted under the garden shed.",
+   "synonyms": "insectivore, small mammal",
    "difficulty": 2
   },
   {
@@ -1480,7 +1480,7 @@
    "word": "SLEEK",
    "part_of_speech": "adjective",
    "definition": "Smooth, glossy, and elegantly streamlined",
-   "phonetic": "/sliːk/",
+   "phonetic": "/ˈsliːk/",
    "example": "The sleek sports car turned every head.",
    "synonyms": "smooth, glossy, streamlined, shiny",
    "difficulty": 1
@@ -1516,7 +1516,7 @@
    "word": "SCORN",
    "part_of_speech": "noun",
    "definition": "Open contempt for someone or something considered unworthy",
-   "phonetic": "/skɔːrn/",
+   "phonetic": "/ˈskɔːrn/",
    "example": "She treated his excuses with scorn.",
    "synonyms": "contempt, disdain, derision, disrespect",
    "difficulty": 2
@@ -1552,7 +1552,7 @@
    "word": "SLANT",
    "part_of_speech": "noun",
    "definition": "A particular point of view or bias in how something is presented",
-   "phonetic": "/slænt/",
+   "phonetic": "/ˈslænt/",
    "example": "The article had a strong political slant.",
    "synonyms": "bias, angle, spin, perspective",
    "difficulty": 2
@@ -1588,7 +1588,7 @@
    "word": "TRACT",
    "part_of_speech": "noun",
    "definition": "An area of land, especially a large one",
-   "phonetic": "/trækt/",
+   "phonetic": "/ˈtrækt/",
    "example": "They bought a large tract of forest.",
    "synonyms": "area, expanse, stretch, plot",
    "difficulty": 2
@@ -1615,7 +1615,7 @@
    "word": "STARK",
    "part_of_speech": "adjective",
    "definition": "Severe or bare in appearance; sharply clear and unpleasant",
-   "phonetic": "/stɑːrk/",
+   "phonetic": "/ˈstɑːrk/",
    "example": "The report paints a stark picture of the economy.",
    "synonyms": "bleak, harsh, bare, austere",
    "difficulty": 2
@@ -1633,7 +1633,7 @@
    "word": "QUEST",
    "part_of_speech": "noun",
    "definition": "A long or arduous search for something",
-   "phonetic": "/kwɛst/",
+   "phonetic": "/ˈkwɛst/",
    "example": "The knights set out on a quest for the Holy Grail.",
    "synonyms": "search, pursuit, mission, expedition",
    "difficulty": 1
@@ -1687,7 +1687,7 @@
    "word": "STALE",
    "part_of_speech": "adjective",
    "definition": "No longer fresh, especially of food",
-   "phonetic": "/steɪl/",
+   "phonetic": "/ˈsteɪl/",
    "example": "The bread had gone stale overnight.",
    "synonyms": "old, dry, hard, musty",
    "difficulty": 1
@@ -1723,7 +1723,7 @@
    "word": "WREST",
    "part_of_speech": "verb",
    "definition": "Forcibly pull something from a person's grasp or control",
-   "phonetic": "/rɛst/",
+   "phonetic": "/ˈrɛst/",
    "example": "The rebels wrested control of the city from the army.",
    "synonyms": "wrench, seize, grab, snatch",
    "difficulty": 3
@@ -1741,7 +1741,7 @@
    "word": "TREAD",
    "part_of_speech": "verb",
    "definition": "Walk or step on, over, or along something",
-   "phonetic": "/trɛd/",
+   "phonetic": "/ˈtrɛd/",
    "example": "Be careful not to tread on the flowers.",
    "synonyms": "step, walk, trample, pace",
    "difficulty": 2
@@ -1822,7 +1822,7 @@
    "word": "STREW",
    "part_of_speech": "verb",
    "definition": "Scatter things untidily over a surface or area",
-   "phonetic": "/struː/",
+   "phonetic": "/ˈstruː/",
    "example": "Toys were strewn across the living room floor.",
    "synonyms": "scatter, spread, sprinkle, litter",
    "difficulty": 3
@@ -1966,7 +1966,7 @@
    "word": "SCANT",
    "part_of_speech": "adjective",
    "definition": "Barely sufficient or adequate in amount",
-   "phonetic": "/skænt/",
+   "phonetic": "/ˈskænt/",
    "example": "He paid scant attention to the warnings.",
    "synonyms": "meager, scarce, little, minimal",
    "difficulty": 2
@@ -1984,7 +1984,7 @@
    "word": "SURGE",
    "part_of_speech": "noun",
    "definition": "A sudden powerful forward or upward movement or increase",
-   "phonetic": "/sɝːdʒ/",
+   "phonetic": "/ˈsɝːdʒ/",
    "example": "There was a surge in demand for umbrellas.",
    "synonyms": "rush, spike, swell, increase",
    "difficulty": 1
@@ -2146,7 +2146,7 @@
    "word": "SHRUG",
    "part_of_speech": "verb",
    "definition": "Raise one's shoulders briefly to show doubt or indifference",
-   "phonetic": "/ʃrʌɡ/",
+   "phonetic": "/ˈʃrʌɡ/",
    "example": "He just shrugged when I asked where she was.",
    "synonyms": "dismiss, brush off, disregard",
    "difficulty": 1
@@ -2200,7 +2200,7 @@
    "word": "SIEGE",
    "part_of_speech": "noun",
    "definition": "A military operation surrounding a town to force its surrender",
-   "phonetic": "/siːdʒ/",
+   "phonetic": "/ˈsiːdʒ/",
    "example": "The city endured a siege lasting several months.",
    "synonyms": "blockade, encirclement, investment",
    "difficulty": 2
@@ -2354,7 +2354,7 @@
    "part_of_speech": "noun",
    "definition": "An excessive enthusiasm or obsession, often widely shared",
    "phonetic": "/ˈmeɪniə/",
-   "example": "Beatles mania swept the country in 1964.",
+   "example": "A mania for tulips once gripped the Dutch.",
    "synonyms": "craze, obsession, frenzy, passion",
    "difficulty": 2
   },
@@ -2389,7 +2389,7 @@
    "word": "SPURN",
    "part_of_speech": "verb",
    "definition": "Reject with disdain or contempt",
-   "phonetic": "/spɝːn/",
+   "phonetic": "/ˈspɝːn/",
    "example": "She spurned all his offers of help.",
    "synonyms": "reject, rebuff, scorn, snub",
    "difficulty": 2
@@ -2398,7 +2398,7 @@
    "word": "VAUNT",
    "part_of_speech": "verb",
    "definition": "Boast about or praise something excessively",
-   "phonetic": "/vɔːnt/",
+   "phonetic": "/ˈvɔːnt/",
    "example": "The company vaunted its new technology.",
    "synonyms": "boast, brag, tout, flaunt",
    "difficulty": 3
@@ -2416,7 +2416,7 @@
    "word": "TRUCE",
    "part_of_speech": "noun",
    "definition": "An agreement between enemies to stop fighting for a time",
-   "phonetic": "/truːs/",
+   "phonetic": "/ˈtruːs/",
    "example": "The warring factions agreed to a truce.",
    "synonyms": "ceasefire, armistice, peace, cessation",
    "difficulty": 2
@@ -2434,7 +2434,7 @@
    "word": "WAIVE",
    "part_of_speech": "verb",
    "definition": "Refrain from insisting on or using a right or claim",
-   "phonetic": "/weɪv/",
+   "phonetic": "/ˈweɪv/",
    "example": "The bank agreed to waive the late fee.",
    "synonyms": "forgo, relinquish, renounce, set aside",
    "difficulty": 2
@@ -2506,7 +2506,7 @@
    "word": "STOUT",
    "part_of_speech": "adjective",
    "definition": "Rather fat or of heavy, solid build",
-   "phonetic": "/staʊt/",
+   "phonetic": "/ˈstaʊt/",
    "example": "A stout man in a tweed jacket opened the door.",
    "synonyms": "plump, portly, stocky, burly",
    "difficulty": 2
@@ -2533,7 +2533,7 @@
    "word": "REIGN",
    "part_of_speech": "verb",
    "definition": "Hold royal office; rule as a monarch",
-   "phonetic": "/reɪn/",
+   "phonetic": "/ˈreɪn/",
    "example": "Queen Victoria reigned for over sixty years.",
    "synonyms": "rule, govern, preside",
    "difficulty": 1
@@ -2587,7 +2587,7 @@
    "word": "SUAVE",
    "part_of_speech": "adjective",
    "definition": "Charming, confident, and elegant, especially of a man",
-   "phonetic": "/swɑːv/",
+   "phonetic": "/ˈswɑːv/",
    "example": "The suave actor charmed the interviewer.",
    "synonyms": "smooth, debonair, urbane, polished",
    "difficulty": 2
@@ -2596,7 +2596,7 @@
    "word": "WREAK",
    "part_of_speech": "verb",
    "definition": "Cause a large amount of damage or harm",
-   "phonetic": "/riːk/",
+   "phonetic": "/ˈriːk/",
    "example": "The hurricane wreaked havoc on the coast.",
    "synonyms": "inflict, cause, unleash, create",
    "difficulty": 3
@@ -2686,7 +2686,7 @@
    "word": "SMITE",
    "part_of_speech": "verb",
    "definition": "Strike with a firm, heavy blow",
-   "phonetic": "/smaɪt/",
+   "phonetic": "/ˈsmaɪt/",
    "example": "The hero smote the dragon with his sword.",
    "synonyms": "strike, hit, smack, wallop",
    "difficulty": 3
@@ -2704,7 +2704,7 @@
    "word": "SLACK",
    "part_of_speech": "adjective",
    "definition": "Not taut or held tightly in position; loose",
-   "phonetic": "/slæk/",
+   "phonetic": "/ˈslæk/",
    "example": "The rope went slack in his hands.",
    "synonyms": "loose, limp, relaxed, saggy",
    "difficulty": 1
@@ -2749,7 +2749,7 @@
    "word": "STAID",
    "part_of_speech": "adjective",
    "definition": "Sedate, respectable, and unadventurous",
-   "phonetic": "/steɪd/",
+   "phonetic": "/ˈsteɪd/",
    "example": "The staid old club finally admitted younger members.",
    "synonyms": "sedate, sober, conventional, prim",
    "difficulty": 3
@@ -2785,7 +2785,7 @@
    "word": "QUASH",
    "part_of_speech": "verb",
    "definition": "Forcefully put an end to something, or officially reject a ruling",
-   "phonetic": "/kwɑːʃ/",
+   "phonetic": "/ˈkwɑːʃ/",
    "example": "The court quashed the earlier conviction.",
    "synonyms": "suppress, crush, annul, overturn",
    "difficulty": 2
@@ -2794,7 +2794,7 @@
    "word": "YEARN",
    "part_of_speech": "verb",
    "definition": "Have an intense feeling of longing for something",
-   "phonetic": "/jɝːn/",
+   "phonetic": "/ˈjɝːn/",
    "example": "She yearned for the quiet of the countryside.",
    "synonyms": "long, ache, crave, pine",
    "difficulty": 2
@@ -2830,7 +2830,7 @@
    "word": "SMIRK",
    "part_of_speech": "verb",
    "definition": "Smile in a smug, conceited, or silly way",
-   "phonetic": "/smɝːk/",
+   "phonetic": "/ˈsmɝːk/",
    "example": "He smirked when his rival tripped on stage.",
    "synonyms": "sneer, simper, leer, grin",
    "difficulty": 2
@@ -2839,7 +2839,7 @@
    "word": "WRATH",
    "part_of_speech": "noun",
    "definition": "Extreme anger",
-   "phonetic": "/ræθ/",
+   "phonetic": "/ˈræθ/",
    "example": "He feared his father's wrath.",
    "synonyms": "rage, fury, anger, ire",
    "difficulty": 2
@@ -2866,7 +2866,7 @@
    "word": "WIELD",
    "part_of_speech": "verb",
    "definition": "Hold and use a weapon or tool, or have and use power",
-   "phonetic": "/wiːld/",
+   "phonetic": "/ˈwiːld/",
    "example": "The knight wielded a heavy sword.",
    "synonyms": "brandish, handle, use, exercise",
    "difficulty": 2
@@ -3019,7 +3019,7 @@
    "word": "PURGE",
    "part_of_speech": "verb",
    "definition": "Rid of unwanted or undesirable people or things",
-   "phonetic": "/pɝːdʒ/",
+   "phonetic": "/ˈpɝːdʒ/",
    "example": "The new leader purged the party of dissenters.",
    "synonyms": "cleanse, rid, eliminate, expel",
    "difficulty": 2
@@ -3037,7 +3037,7 @@
    "word": "QUALM",
    "part_of_speech": "noun",
    "definition": "An uneasy feeling of doubt about one's own conduct",
-   "phonetic": "/kwɑːm/",
+   "phonetic": "/ˈkwɑːm/",
    "example": "She had no qualms about asking for a raise.",
    "synonyms": "misgiving, scruple, doubt, hesitation",
    "difficulty": 2
@@ -3046,7 +3046,7 @@
    "word": "TAUNT",
    "part_of_speech": "verb",
    "definition": "Provoke or challenge someone with insulting remarks",
-   "phonetic": "/tɔːnt/",
+   "phonetic": "/ˈtɔːnt/",
    "example": "The bullies taunted him on the playground.",
    "synonyms": "jeer, mock, tease, goad",
    "difficulty": 2
@@ -3208,7 +3208,7 @@
    "word": "SHIRK",
    "part_of_speech": "verb",
    "definition": "Avoid or neglect a duty or responsibility",
-   "phonetic": "/ʃɝːk/",
+   "phonetic": "/ˈʃɝːk/",
    "example": "He never shirked his responsibilities at work.",
    "synonyms": "evade, dodge, avoid, neglect",
    "difficulty": 2
@@ -3344,7 +3344,7 @@
   {
    "word": "DEFACE",
    "part_of_speech": "verb",
-   "definition": "Spoil the surface or appearance of something, as with graffiti",
+   "definition": "Spoil the look of something, as by marking it with graffiti",
    "phonetic": "/dɪˈfeɪs/",
    "example": "Vandals defaced the statue with spray paint.",
    "synonyms": "vandalize, mar, disfigure, damage",
@@ -3354,7 +3354,7 @@
    "word": "FLEECE",
    "part_of_speech": "verb",
    "definition": "Obtain a great deal of money from someone by trickery",
-   "phonetic": "/fliːs/",
+   "phonetic": "/ˈfliːs/",
    "example": "The con artist fleeced tourists out of thousands.",
    "synonyms": "swindle, cheat, defraud, con",
    "difficulty": 2
@@ -3426,7 +3426,7 @@
    "word": "BROACH",
    "part_of_speech": "verb",
    "definition": "Raise a sensitive subject for discussion",
-   "phonetic": "/broʊtʃ/",
+   "phonetic": "/ˈbroʊtʃ/",
    "example": "She was nervous to broach the topic of money.",
    "synonyms": "raise, introduce, mention, bring up",
    "difficulty": 3
@@ -3525,7 +3525,7 @@
    "word": "STRIFE",
    "part_of_speech": "noun",
    "definition": "Angry or bitter disagreement; conflict",
-   "phonetic": "/straɪf/",
+   "phonetic": "/ˈstraɪf/",
    "example": "Years of civil strife had left the country poor.",
    "synonyms": "conflict, discord, friction, dissension",
    "difficulty": 2
@@ -3543,7 +3543,7 @@
    "word": "FRINGE",
    "part_of_speech": "noun",
    "definition": "The outer edge of an area, group, or activity",
-   "phonetic": "/frɪndʒ/",
+   "phonetic": "/ˈfrɪndʒ/",
    "example": "They lived on the fringe of the city.",
    "synonyms": "edge, margin, periphery, border",
    "difficulty": 1
@@ -3635,7 +3635,7 @@
    "definition": "Go back on a promise, deal, or commitment",
    "phonetic": "/rɪˈnɛɡ/",
    "example": "He reneged on his promise to pay us back.",
-   "synonyms": "default, backtrack, welsh, retract",
+   "synonyms": "default, backtrack, go back on, retract",
    "difficulty": 3
   },
   {
@@ -3660,7 +3660,7 @@
    "word": "QUAINT",
    "part_of_speech": "adjective",
    "definition": "Attractively unusual or old-fashioned",
-   "phonetic": "/kweɪnt/",
+   "phonetic": "/ˈkweɪnt/",
    "example": "We stayed in a quaint cottage by the sea.",
    "synonyms": "charming, old-fashioned, picturesque, quirky",
    "difficulty": 2
@@ -3768,7 +3768,7 @@
    "word": "QUENCH",
    "part_of_speech": "verb",
    "definition": "Satisfy thirst by drinking",
-   "phonetic": "/kwɛntʃ/",
+   "phonetic": "/ˈkwɛntʃ/",
    "example": "Cold lemonade quenched our thirst after the hike.",
    "synonyms": "satisfy, slake, sate",
    "difficulty": 2
@@ -3876,7 +3876,7 @@
    "word": "GAUCHE",
    "part_of_speech": "adjective",
    "definition": "Lacking ease or grace; socially awkward",
-   "phonetic": "/ɡoʊʃ/",
+   "phonetic": "/ˈɡoʊʃ/",
    "example": "Asking about his salary seemed rather gauche.",
    "synonyms": "awkward, tactless, clumsy, inept",
    "difficulty": 3
@@ -3948,7 +3948,7 @@
    "word": "CRINGE",
    "part_of_speech": "verb",
    "definition": "Shrink back or wince in fear, embarrassment, or disgust",
-   "phonetic": "/krɪndʒ/",
+   "phonetic": "/ˈkrɪndʒ/",
    "example": "I cringe whenever I hear my old recordings.",
    "synonyms": "wince, flinch, recoil, cower",
    "difficulty": 1
@@ -4029,7 +4029,7 @@
    "word": "SHREWD",
    "part_of_speech": "adjective",
    "definition": "Having sharp judgment and practical cleverness",
-   "phonetic": "/ʃruːd/",
+   "phonetic": "/ˈʃruːd/",
    "example": "She is a shrewd and successful businesswoman.",
    "synonyms": "astute, clever, sharp, canny",
    "difficulty": 2
@@ -4109,7 +4109,7 @@
   {
    "word": "EFFACE",
    "part_of_speech": "verb",
-   "definition": "Erase a mark from a surface; make oneself inconspicuous",
+   "definition": "Rub out or wear away a mark or inscription until it disappears",
    "phonetic": "/ɪˈfeɪs/",
    "example": "Time had effaced the inscription on the tomb.",
    "synonyms": "erase, obliterate, wipe out, remove",
@@ -4199,7 +4199,7 @@
   {
    "word": "LUNACY",
    "part_of_speech": "noun",
-   "definition": "Extreme foolishness; also, the state of being mentally ill",
+   "definition": "Extreme foolishness or senselessness",
    "phonetic": "/ˈluːnəsi/",
    "example": "Driving in this blizzard would be sheer lunacy.",
    "synonyms": "madness, folly, insanity, idiocy",
@@ -4290,7 +4290,7 @@
    "word": "THROES",
    "part_of_speech": "noun",
    "definition": "Intense or violent pain and struggle accompanying a process",
-   "phonetic": "/θroʊz/",
+   "phonetic": "/ˈθroʊz/",
    "example": "The country was in the throes of revolution.",
    "synonyms": "agony, pangs, struggle, turmoil",
    "difficulty": 3
@@ -4344,7 +4344,7 @@
    "word": "HOARSE",
    "part_of_speech": "adjective",
    "definition": "Of a voice, sounding rough and harsh, as from a sore throat",
-   "phonetic": "/hɔːrs/",
+   "phonetic": "/ˈhɔːrs/",
    "example": "After the concert, her voice was hoarse from singing.",
    "synonyms": "husky, croaky, raspy, gravelly",
    "difficulty": 1
@@ -4488,7 +4488,7 @@
    "word": "GRUDGE",
    "part_of_speech": "noun",
    "definition": "A persistent feeling of ill will resulting from a past insult",
-   "phonetic": "/ɡrʌdʒ/",
+   "phonetic": "/ˈɡrʌdʒ/",
    "example": "She held a grudge against him for years.",
    "synonyms": "resentment, bitterness, rancor, spite",
    "difficulty": 1
@@ -4524,7 +4524,7 @@
    "word": "SPLICE",
    "part_of_speech": "verb",
    "definition": "Join two pieces of rope, film, or tape by connecting their ends",
-   "phonetic": "/splaɪs/",
+   "phonetic": "/ˈsplaɪs/",
    "example": "The editor spliced the two scenes together.",
    "synonyms": "join, connect, interweave, unite",
    "difficulty": 2
@@ -4677,7 +4677,7 @@
    "word": "BLIGHT",
    "part_of_speech": "noun",
    "definition": "A plant disease, or anything that spoils or damages",
-   "phonetic": "/blaɪt/",
+   "phonetic": "/ˈblaɪt/",
    "example": "The abandoned factory was a blight on the neighborhood.",
    "synonyms": "affliction, plague, scourge, disease",
    "difficulty": 2
@@ -4758,7 +4758,7 @@
    "word": "THWART",
    "part_of_speech": "verb",
    "definition": "Prevent someone from accomplishing something",
-   "phonetic": "/θwɔːrt/",
+   "phonetic": "/ˈθwɔːrt/",
    "example": "Police thwarted the robbery attempt.",
    "synonyms": "foil, frustrate, block, stymie",
    "difficulty": 2
@@ -5019,7 +5019,7 @@
    "word": "LOATHE",
    "part_of_speech": "verb",
    "definition": "Feel intense dislike or disgust for",
-   "phonetic": "/loʊð/",
+   "phonetic": "/ˈloʊð/",
    "example": "I loathe waking up early on weekends.",
    "synonyms": "hate, detest, abhor, despise",
    "difficulty": 2
@@ -5091,7 +5091,7 @@
    "word": "FLAUNT",
    "part_of_speech": "verb",
    "definition": "Display something ostentatiously to provoke envy or admiration",
-   "phonetic": "/flɔːnt/",
+   "phonetic": "/ˈflɔːnt/",
    "example": "He loved to flaunt his expensive new watch.",
    "synonyms": "show off, parade, display, brandish",
    "difficulty": 2
@@ -5271,7 +5271,7 @@
    "word": "DRUDGE",
    "part_of_speech": "noun",
    "definition": "A person made to do hard, menial, or dull work",
-   "phonetic": "/drʌdʒ/",
+   "phonetic": "/ˈdrʌdʒ/",
    "example": "He felt like an office drudge with no future.",
    "synonyms": "toiler, laborer, menial, workhorse",
    "difficulty": 3
@@ -5298,7 +5298,7 @@
    "word": "SLEUTH",
    "part_of_speech": "noun",
    "definition": "A person who investigates crimes or mysteries",
-   "phonetic": "/sluːθ/",
+   "phonetic": "/ˈsluːθ/",
    "example": "The amateur sleuth solved the case before the police.",
    "synonyms": "detective, investigator, gumshoe, private eye",
    "difficulty": 2
@@ -5424,7 +5424,7 @@
    "word": "BLITHE",
    "part_of_speech": "adjective",
    "definition": "Showing a casual and cheerful indifference; carefree",
-   "phonetic": "/blaɪð/",
+   "phonetic": "/ˈblaɪð/",
    "example": "He showed a blithe disregard for the rules.",
    "synonyms": "carefree, cheerful, heedless, casual",
    "difficulty": 3
@@ -5550,7 +5550,7 @@
    "word": "CLIQUE",
    "part_of_speech": "noun",
    "definition": "A small, exclusive group of people who spend time together",
-   "phonetic": "/klik/",
+   "phonetic": "/ˈklik/",
    "example": "The new student struggled to break into any clique.",
    "synonyms": "coterie, set, circle, faction",
    "difficulty": 2
@@ -5604,7 +5604,7 @@
    "word": "SOOTHE",
    "part_of_speech": "verb",
    "definition": "Gently calm a person or ease pain or distress",
-   "phonetic": "/suːð/",
+   "phonetic": "/ˈsuːð/",
    "example": "She sang softly to soothe the crying baby.",
    "synonyms": "calm, comfort, relieve, ease",
    "difficulty": 1
@@ -5783,10 +5783,10 @@
   {
    "word": "BREACH",
    "part_of_speech": "noun",
-   "definition": "An act of breaking a law, agreement, or code of conduct",
-   "phonetic": "/britʃ/",
+   "definition": "An act of violating a law, agreement, or code of conduct",
+   "phonetic": "/ˈbritʃ/",
    "example": "Sharing the data was a breach of contract.",
-   "synonyms": "violation, infringement, break, contravention",
+   "synonyms": "violation, infringement, infraction, contravention",
    "difficulty": 2
   },
   {
@@ -6216,7 +6216,7 @@
    "word": "PLIGHT",
    "part_of_speech": "noun",
    "definition": "A dangerous, difficult, or unfortunate situation",
-   "phonetic": "/plaɪt/",
+   "phonetic": "/ˈplaɪt/",
    "example": "The documentary highlighted the plight of refugees.",
    "synonyms": "predicament, trouble, difficulty, quandary",
    "difficulty": 2
@@ -6288,7 +6288,7 @@
    "word": "CHASTE",
    "part_of_speech": "adjective",
    "definition": "Abstaining from sexual activity; pure and modest",
-   "phonetic": "/tʃeɪst/",
+   "phonetic": "/ˈtʃeɪst/",
    "example": "They shared a chaste kiss on the cheek.",
    "synonyms": "pure, virtuous, modest, innocent",
    "difficulty": 2
@@ -6326,7 +6326,7 @@
    "definition": "Freedom from contamination, dirt, or foreign substances",
    "phonetic": "/ˈpjʊrəti/",
    "example": "The lab tested the purity of the water.",
-   "synonyms": "cleanness, clearness, wholesomeness, innocence",
+   "synonyms": "cleanness, clearness, cleanliness",
    "difficulty": 1
   },
   {
@@ -6351,7 +6351,7 @@
    "word": "COARSE",
    "part_of_speech": "adjective",
    "definition": "Rough or harsh in texture; also rude or vulgar",
-   "phonetic": "/kɔrs/",
+   "phonetic": "/ˈkɔrs/",
    "example": "The blanket was made of coarse wool.",
    "synonyms": "rough, crude, harsh, vulgar",
    "difficulty": 1

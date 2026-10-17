@@ -51,7 +51,8 @@ void main() {
           }
           expect(partsOfSpeech, contains(entry['part_of_speech']), reason: '$word');
           expect([1, 2, 3], contains(entry['difficulty']), reason: '$word');
-          expect(entry['phonetic'], matches(RegExp(r'^/.+/$')), reason: '$word');
+          // IPA between slashes, always with a primary stress mark (one-syllable words too).
+          expect(entry['phonetic'], matches(RegExp(r'^/.*ˈ.*/$')), reason: '$word');
         }
       });
 
