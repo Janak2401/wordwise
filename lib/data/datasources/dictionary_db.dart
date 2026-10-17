@@ -163,7 +163,7 @@ class DictionaryDatabase {
         0;
     if (count == 0) return null;
 
-    final index = GameConstants.dayNumber(date) % count;
+    final index = GameConstants.scheduleIndex(date, count);
     final maps = await db.query(
       'words',
       where: 'length = ? AND schedule_index = ?',

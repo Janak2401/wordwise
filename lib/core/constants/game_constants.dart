@@ -25,6 +25,10 @@ class GameConstants {
     return day.difference(scheduleEpoch).inDays;
   }
 
+  /// Position in a schedule of [count] words for [date]; wraps around after [count] days
+  /// and stays in range for dates before [scheduleEpoch].
+  static int scheduleIndex(DateTime date, int count) => dayNumber(date) % count;
+
   /// `yyyy-mm-dd` key for the calendar date of [date].
   static String dateKey(DateTime date) {
     final y = date.year.toString().padLeft(4, '0');

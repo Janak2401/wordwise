@@ -8,6 +8,7 @@ import '../../../data/repositories/dictionary_repository.dart';
 import '../../../data/datasources/settings_store.dart';
 import '../../../data/datasources/game_state_store.dart';
 import '../../stats/providers/stats_provider.dart';
+import '../logic/guess_evaluator.dart';
 
 enum GameStatus { playing, won, lost }
 
@@ -266,31 +267,14 @@ class GameNotifier extends StateNotifier<GameState> {
     }
 
     // Evaluate tiles with duplicate handling
-    final evaluation = _evaluateGuess(guess, target);
+    final evaluation = GuessEvaluator.evaluate(guess, target);
     final newRow = List.generate(
       state.wordLength,
       (i) => GuessLetter(char: guess[i], evaluation: evaluation[i]),
     );
 
     final updatedRows = [...state.submittedRows, newRow];
-    final updatedKeys = Map<String, LetterEvaluation>.from(state.keyEvaluations);
-
-    for (int i = 0; i < guess.length; i++) {
-      final char = guess[i];
-      final currentEval = updatedKeys[char] ?? LetterEvaluation.empty;
-      final newEval = evaluation[i];
-
-      if (newEval == LetterEvaluation.correct) {
-        updatedKeys[char] = LetterEvaluation.correct;
-      } else if (newEval == LetterEvaluation.wrongPosition &&
-          currentEval != LetterEvaluation.correct) {
-        updatedKeys[char] = LetterEvaluation.wrongPosition;
-      } else if (newEval == LetterEvaluation.absent &&
-          currentEval != LetterEvaluation.correct &&
-          currentEval != LetterEvaluation.wrongPosition) {
-        updatedKeys[char] = LetterEvaluation.absent;
-      }
-    }
+    final updatedKeys = GuessEvaluator.mergeKeyEvaluations(state.keyEvaluations, guess, evaluation);
 
     final isWon = guess == target;
     final isLost = !isWon && updatedRows.length >= state.maxGuesses;
@@ -342,36 +326,6 @@ class GameNotifier extends StateNotifier<GameState> {
       'keyEvaluations': serializedKeys,
       'status': state.status.name,
     });
-  }
-
-  List<LetterEvaluation> _evaluateGuess(String guess, String target) {
-    final len = guess.length;
-    final result = List<LetterEvaluation>.filled(len, LetterEvaluation.absent);
-    final targetLetters = target.split('');
-    final targetTaken = List<bool>.filled(len, false);
-
-    // Pass 1: exact matches
-    for (int i = 0; i < len; i++) {
-      if (guess[i] == targetLetters[i]) {
-        result[i] = LetterEvaluation.correct;
-        targetTaken[i] = true;
-      }
-    }
-
-    // Pass 2: wrong position
-    for (int i = 0; i < len; i++) {
-      if (result[i] == LetterEvaluation.correct) continue;
-
-      for (int j = 0; j < len; j++) {
-        if (!targetTaken[j] && guess[i] == targetLetters[j]) {
-          result[i] = LetterEvaluation.wrongPosition;
-          targetTaken[j] = true;
-          break;
-        }
-      }
-    }
-
-    return result;
   }
 
   void triggerShake(String msg) {
