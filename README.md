@@ -46,7 +46,7 @@
   - [Hive](https://pub.dev/packages/hive_flutter) (Preferences, streaks, game state)
   - [SQLite](https://pub.dev/packages/sqflite) (`sqflite` for curated vocabulary & word bank)
 - **Audio & TTS**: [flutter_tts](https://pub.dev/packages/flutter_tts)
-- **Typography & Styling**: Google Fonts (`Inter`); light/dark colors via the `AppPalette` theme extension
+- **Typography & Styling**: `Inter`, bundled in `assets/fonts` ([SIL Open Font License](assets/fonts/OFL.txt)); light/dark colors via the `AppPalette` theme extension
 
 ---
 

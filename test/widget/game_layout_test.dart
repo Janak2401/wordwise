@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_tts/flutter_tts.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'package:wordwise/core/constants/game_constants.dart';
 import 'package:wordwise/core/theme/app_theme.dart';
 import 'package:wordwise/data/models/guess_result.dart';
@@ -94,9 +93,6 @@ Future<void> _pumpGame(
 }
 
 void main() {
-  // Fonts can't be downloaded in tests; fall back to the default font.
-  GoogleFonts.config.allowRuntimeFetching = false;
-
   const screens = {
     'small 360x640': Size(360, 640),
     'medium 393x851': Size(393, 851),
