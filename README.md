@@ -101,7 +101,9 @@ lib/
    flutter run
    ```
 
-4. Build Release APK:
+   Debug builds install as a separate app, "WordWise Dev", with its own data.
+
+4. Build Release APK (signed with your key if `android/key.properties` exists, otherwise with the debug key):
    ```bash
    flutter build apk --release
    ```
