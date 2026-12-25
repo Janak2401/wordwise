@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:wordwise/core/constants/game_constants.dart';
+import 'package:wordwise/data/datasources/word_sync.dart';
 
 /// Checks the bundled answer lists, so a bad edit to words.json fails here instead of in the app.
 void main() {
@@ -16,6 +17,11 @@ void main() {
   const requiredFields = ['word', 'part_of_speech', 'definition', 'phonetic', 'example', 'synonyms', 'difficulty'];
   const partsOfSpeech = {'noun', 'verb', 'adjective', 'adverb'};
 
+  // Fingerprints of the first 730 words in play order. Moving, removing or replacing one changes
+  // which word a day gets, so new words may only be added at the end.
+  const releasedCount = 730;
+  const releasedOrder = {'five': '50aca913', 'six': '1db5a7e0'};
+
   test('has one list per supported length', () {
     expect(lists.keys.toSet(), expectedLists.keys.toSet());
     expect(expectedLists.values.toList(), GameConstants.supportedLengths);
@@ -26,8 +32,13 @@ void main() {
       final entries = (lists[name] as List).cast<Map<String, dynamic>>();
       final words = entries.map((e) => e['word'] as String).toList();
 
-      test('has 365 words, one per day of the year', () {
-        expect(entries, hasLength(365));
+      test('covers two years without a repeat', () {
+        expect(entries, hasLength(730));
+      });
+
+      test('released words keep their place in the schedule', () {
+        final released = words.take(releasedCount).toList();
+        expect(WordSync.fingerprint({'words': released}), releasedOrder[name]);
       });
 
       test('every word is uppercase, $length letters and unique', () {

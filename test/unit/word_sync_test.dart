@@ -175,6 +175,30 @@ void main() {
     expect(await WordSync.syncIfChanged(db, lists), isFalse);
   });
 
+  test('adding the second year keeps ids, bookmarks and every word of the first year', () async {
+    final full = jsonDecode(File('assets/data/words.json').readAsStringSync()) as Map<String, dynamic>;
+    final firstYear = {for (final e in full.entries) e.key: (e.value as List).take(365).toList()};
+    final epoch = GameConstants.scheduleEpoch;
+    Future<List<int?>> dailyIds(int from, int to) async => [
+          for (var day = from; day < to; day++)
+            for (final length in GameConstants.supportedLengths)
+              (await DictionaryDatabase.dailyWord(db, DateTime(epoch.year, epoch.month, epoch.day + day), length))?.id,
+        ];
+
+    await WordSync.syncIfChanged(db, firstYear);
+    await bookmark((firstYear['five']!.first as Map)['word'] as String);
+    final before = await dailyIds(0, 365);
+
+    expect(await WordSync.syncIfChanged(db, full), isTrue);
+
+    expect(await dailyIds(0, 365), before);
+    expect(await db.query('word_bank'), hasLength(1));
+    // The second year is all new words, and the schedule only wraps after it.
+    final secondYear = await dailyIds(365, 730);
+    expect(secondYear.toSet().intersection(before.toSet()), isEmpty);
+    expect(await dailyIds(730, 731), before.take(2));
+  });
+
   test('the fingerprint ignores formatting but not content', () {
     final reformatted = jsonDecode(const JsonEncoder.withIndent('    ').convert(v1)) as Map<String, dynamic>;
     expect(WordSync.fingerprint(reformatted), WordSync.fingerprint(v1));

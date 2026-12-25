@@ -8,7 +8,7 @@
 
 - **One Word a Day**:
   - Choose 5 letters (6 guesses) or 6 letters (7 guesses) before your first guess; the choice locks until tomorrow.
-  - 365 curated words per length, so neither length repeats for a year. Every device gets the same word on the same day.
+  - 730 curated words per length, so neither length repeats for two years. Every device gets the same word on the same day.
   - Countdown to the next word, and a numbered share grid (`WordWise #12 4/6`).
 - **Vocabulary-First Gameplay**:
   - Real-time definition clues during the game.
@@ -28,7 +28,7 @@
 
 ## 📖 Word Data
 
-- `assets/data/words.json` holds the answer lists: `five` and `six`, 365 entries each. Each list's order is its daily play order (day 0 is `GameConstants.scheduleEpoch`).
+- `assets/data/words.json` holds the answer lists: `five` and `six`, 730 entries each. Each list's order is its daily play order (day 0 is `GameConstants.scheduleEpoch`), so add new words only at the end, and before the list first wraps around on 30 September 2028.
 - Each entry has `word`, `part_of_speech`, `definition` (shown as the in-game clue, so it never contains the word), `phonetic`, `example`, `synonyms` and `difficulty` (1–3).
 - `assets/data/valid_guesses.txt` is the list of accepted 5- and 6-letter guesses.
 - Edits to `words.json` reach installed apps on their next launch: `WordSync` notices the list changed and updates each word in place (matched by its text), so bookmarks, history and today's game are kept. Removing a word only takes it off the schedule; nothing is deleted.
