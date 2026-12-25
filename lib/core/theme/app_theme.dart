@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 import '../constants/app_colors.dart';
+import '../constants/app_typography.dart';
 
 /// Colors that change between light and dark mode. Read with `AppPalette.of(context)`
 /// instead of picking `AppColors.x` / `AppColors.lightX` by hand.
@@ -94,6 +94,7 @@ class AppTheme {
 
     return ThemeData(
       brightness: brightness,
+      fontFamily: AppTypography.fontFamily,
       scaffoldBackgroundColor: palette.background,
       colorScheme: baseScheme.copyWith(
         surface: palette.surface,
@@ -103,7 +104,8 @@ class AppTheme {
       ),
       dividerColor: palette.border,
       // Text without an explicit color falls back to the palette's primary text color.
-      textTheme: GoogleFonts.interTextTheme(baseText).apply(
+      textTheme: baseText.apply(
+        fontFamily: AppTypography.fontFamily,
         bodyColor: palette.textPrimary,
         displayColor: palette.textPrimary,
       ),

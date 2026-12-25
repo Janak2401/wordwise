@@ -42,11 +42,13 @@ class _GameScreenState extends ConsumerState<GameScreen> with WidgetsBindingObse
     }
   }
 
-  /// Auto-opens results only when a guess just finished the game, not when a finished game is restored.
+  /// Auto-opens results only when a guess just finished the game, not when a finished game is loaded
+  /// at launch or from a backup; only a guess sets [GameState.revealRow].
   void _onGameStateChanged(GameState? previous, GameState next) {
     final justFinished = previous != null &&
         previous.status == GameStatus.playing &&
         next.status != GameStatus.playing &&
+        next.revealRow != null &&
         previous.targetWord?.id == next.targetWord?.id;
     if (justFinished) {
       // Let the tile flip finish first.

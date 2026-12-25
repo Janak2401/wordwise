@@ -8,7 +8,7 @@
 
 - **One Word a Day**:
   - Choose 5 letters (6 guesses) or 6 letters (7 guesses) before your first guess; the choice locks until tomorrow.
-  - 365 curated words per length, so neither length repeats for a year. Every device gets the same word on the same day.
+  - 730 curated words per length, so neither length repeats for two years. Every device gets the same word on the same day.
   - Countdown to the next word, and a numbered share grid (`WordWise #12 4/6`).
 - **Vocabulary-First Gameplay**:
   - Real-time definition clues during the game.
@@ -21,6 +21,8 @@
   - Win percentage, current streak, max streak, and guess distribution histogram. A missed day breaks the streak.
 - **Minimal Ink Design**:
   - Distraction-free, flat dark charcoal aesthetic (`#121213`) with smooth 3D tile animations and custom tactile keyboard.
+- **Backup & Restore**:
+  - Settings can save your Word Bank, stats, streak, history and settings to one JSON file, and restore it on any install. Restoring replaces the current data; if it fails or is interrupted, the current data is put back.
 - **100% Offline-First**:
   - Powered by local SQLite dictionary database and Hive key-value storage. No cloud dependencies or logins required.
 
@@ -28,7 +30,7 @@
 
 ## 📖 Word Data
 
-- `assets/data/words.json` holds the answer lists: `five` and `six`, 365 entries each. Each list's order is its daily play order (day 0 is `GameConstants.scheduleEpoch`).
+- `assets/data/words.json` holds the answer lists: `five` and `six`, 730 entries each. Each list's order is its daily play order (day 0 is `GameConstants.scheduleEpoch`), so add new words only at the end, and before the list first wraps around on 30 September 2028.
 - Each entry has `word`, `part_of_speech`, `definition` (shown as the in-game clue, so it never contains the word), `phonetic`, `example`, `synonyms` and `difficulty` (1–3).
 - `assets/data/valid_guesses.txt` is the list of accepted 5- and 6-letter guesses.
 - Edits to `words.json` reach installed apps on their next launch: `WordSync` notices the list changed and updates each word in place (matched by its text), so bookmarks, history and today's game are kept. Removing a word only takes it off the schedule; nothing is deleted.
@@ -44,7 +46,7 @@
   - [Hive](https://pub.dev/packages/hive_flutter) (Preferences, streaks, game state)
   - [SQLite](https://pub.dev/packages/sqflite) (`sqflite` for curated vocabulary & word bank)
 - **Audio & TTS**: [flutter_tts](https://pub.dev/packages/flutter_tts)
-- **Typography & Styling**: Google Fonts (`Inter`); light/dark colors via the `AppPalette` theme extension
+- **Typography & Styling**: `Inter`, bundled in `assets/fonts` ([SIL Open Font License](assets/fonts/OFL.txt)); light/dark colors via the `AppPalette` theme extension
 
 ---
 
@@ -99,7 +101,9 @@ lib/
    flutter run
    ```
 
-4. Build Release APK:
+   Debug builds install as a separate app, "WordWise Dev", with its own data.
+
+4. Build Release APK (signed with your key if `android/key.properties` exists, otherwise with the debug key):
    ```bash
    flutter build apk --release
    ```
