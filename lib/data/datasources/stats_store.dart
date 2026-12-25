@@ -15,7 +15,9 @@ class StatsStore {
   static int get totalWon => _box?.get('totalWon', defaultValue: 0) ?? 0;
   static int get maxStreak => _box?.get('maxStreak', defaultValue: 0) ?? 0;
   static String? get lastPlayedDate => _box?.get('lastPlayedDate');
-  static int get _storedStreak => _box?.get('currentStreak', defaultValue: 0) ?? 0;
+
+  /// The streak after the last finished game; [currentStreakOn] tells whether it still stands.
+  static int get storedStreak => _box?.get('currentStreak', defaultValue: 0) ?? 0;
 
   /// One slot per guess count, sized to the longest word's guess limit.
   static List<int> get guessDistribution {
@@ -34,7 +36,7 @@ class StatsStore {
     final last = lastPlayedDate == null ? null : DateTime.tryParse(lastPlayedDate!);
     if (last == null) return 0;
     final gap = GameConstants.dayNumber(today) - GameConstants.dayNumber(last);
-    return gap <= 1 ? _storedStreak : 0;
+    return gap <= 1 ? storedStreak : 0;
   }
 
   /// Records the result for [date]. A date that already has a result is ignored.

@@ -21,6 +21,8 @@
   - Win percentage, current streak, max streak, and guess distribution histogram. A missed day breaks the streak.
 - **Minimal Ink Design**:
   - Distraction-free, flat dark charcoal aesthetic (`#121213`) with smooth 3D tile animations and custom tactile keyboard.
+- **Backup & Restore**:
+  - Settings can save your Word Bank, stats, streak, history and settings to one JSON file, and restore it on any install. Restoring replaces the current data; if it fails or is interrupted, the current data is put back.
 - **100% Offline-First**:
   - Powered by local SQLite dictionary database and Hive key-value storage. No cloud dependencies or logins required.
 
